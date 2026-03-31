@@ -1,0 +1,26 @@
+{
+  "name": "streetsmart-exb",
+  "label": "streetsmart-exb",
+  "type": "widget",
+  "version": "26.1.0",
+  "exbVersion": "1.17.0",
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "author": "Cyclomedia",
+  "description": "This is the Street Smart widget for the Experience Builder.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {},
+  "translatedLocales": [
+    "en",
+    "es",
+    "de",
+    "fr",
+    "nl"
+  ],
+  "defaultSize": {
+    "width": 400,
+    "height": 300
+  }
+}
